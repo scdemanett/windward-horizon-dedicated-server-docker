@@ -179,3 +179,7 @@ If you have existing world saves:
 ### 2. Run the Server
 
 The server executable is automatically included in the Docker image. Simply run the container with your desired configuration.
+
+## Support the project
+
+This Docker setup is free to use. If it's useful to you, you can support its development through [GitHub Sponsors](https://github.com/sponsors/scdemanett) or [Ko-fi](https://ko-fi.com/multimediality). Donations go to this project's developer, not to the makers of Windward Horizon.
